@@ -1,0 +1,29 @@
+[plugin]
+id = "com.sho.steamcloudswitch"
+name = "Steam Cloud Switch"
+version = "1.0.0"
+author = "Sho"
+description = "View installed Steam games and bulk-disable or bulk-enable Steam Cloud sync, with an optional Library quick toggle and Steam Settings integration."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "auto"
+
+[dev]
+auto_restart = true
+reload_steamui_when = "both"
+
+[logger]
+padding = 0
+backend_prefix  = "BCK"
+frontend_prefix = "FRT"
+webview_prefix  = "WEB"
+
+[patches]
+debug = false

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Millennium / Starlight generated files
+/.millennium
+.millennium/lsp/
+
+# Compiled release packages (upload to GitHub Releases instead)
+dist/
+*.star
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
